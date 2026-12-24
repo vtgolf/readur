@@ -1,5 +1,28 @@
 # Changelog
 
+## [3.1.8](https://github.com/readur/readur/compare/v3.1.7...v3.1.8) (2026-12-24)
+
+
+### Documentation
+
+* fix generated initial-admin-password path in .env.example ([#1220](https://github.com/readur/readur/issues/1220)) ([0cdbef9](https://github.com/readur/readur/commit/0cdbef9fb02b5b8918a7366c0e0de6701edff642))
+
+
+### Miscellaneous Chores
+
+* **github-action:** Update github-actions ([#1240](https://github.com/readur/readur/issues/1240)) ([ba0f569](https://github.com/readur/readur/commit/ba0f569f90a584d0c023e5936b76c621662102d8))
+* **github-action:** Update github-actions ([#1242](https://github.com/readur/readur/issues/1242)) ([e5313da](https://github.com/readur/readur/commit/e5313daa57a87f65e2ba3891537db3ffeff83923))
+* **npm:** Update dependency @playwright/test (1.66.0 ➔ 1.66.1) ([#1235](https://github.com/readur/readur/issues/1235)) ([1faafa4](https://github.com/readur/readur/commit/1faafa478051577829d7f83f023085bafe290767))
+* **npm:** Update dependency i18next-browser-languagedetector (8.3.1 ➔ 8.3.2) ([#1239](https://github.com/readur/readur/issues/1239)) ([a3d1392](https://github.com/readur/readur/commit/a3d1392c0dcf6dac924f718e5d060da4948ee9dd))
+* **npm:** Update dependency lucide-react (1.91.0 ➔ 1.94.0) ([#1229](https://github.com/readur/readur/issues/1229)) ([83f3085](https://github.com/readur/readur/commit/83f30850c6295cc907654d7fd6811c1f6ae16f92))
+* **npm:** Update dependency typescript (7.0.2 ➔ 7.1.2) ([#1236](https://github.com/readur/readur/issues/1236)) ([d6e8ec4](https://github.com/readur/readur/commit/d6e8ec43c56b05ea974fba70f07d1f4a83789c8e))
+* **rust:** Update crate dav-server (0.12.0 ➔ 0.12.1) ([#1241](https://github.com/readur/readur/issues/1241)) ([55b3e97](https://github.com/readur/readur/commit/55b3e9763f052fe169a769fc4b9fb43903fdf348))
+* **rust:** Update crate libc (0.2.191 ➔ 0.2.192) ([#1243](https://github.com/readur/readur/issues/1243)) ([014b89c](https://github.com/readur/readur/commit/014b89c46458040df1c4dc925f09168a88bdda95))
+* **rust:** Update crate quick-xml (0.42.0 ➔ 0.43.0) ([#1244](https://github.com/readur/readur/issues/1244)) ([6463598](https://github.com/readur/readur/commit/646359876a1fab2769183ae61636517a0840d3eb))
+* **rust:** Update crate rmcp (3.15.0 ➔ 3.16.0) ([#1237](https://github.com/readur/readur/issues/1237)) ([3a26dd6](https://github.com/readur/readur/commit/3a26dd6177bd534dcbf0b6fc71045bc5bea1b40d))
+* **rust:** Update crate tokio (1.54.2 ➔ 1.55.0) ([#1245](https://github.com/readur/readur/issues/1245)) ([69df490](https://github.com/readur/readur/commit/69df4901ff149bd4be6583d2fb9380435e55562d))
+* **rust:** Update crate zip (9.9.0 ➔ 9.10.0) ([#1238](https://github.com/readur/readur/issues/1238)) ([945af2b](https://github.com/readur/readur/commit/945af2bf7e1e49f4dfa49ee6770a639fe3b48d98))
+
 ## [3.1.7](https://github.com/readur/readur/compare/v3.1.6...v3.1.7) (2026-12-20)
 
 
